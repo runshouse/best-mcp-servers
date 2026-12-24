@@ -8034,6 +8034,34 @@
       "endpoint": "https://library.maestrogtm.com/mcp",
       "tier": "verified",
       "badge_url": "https://timkeeeeeen.github.io/maestro-ad-library-skill/mcp.html"
+    },
+    {
+      "slug": "magic-hour",
+      "name": "Magic Hour MCP",
+      "profile": "https://bestmcpservers.ai/servers/magic-hour",
+      "repo": "https://github.com/magichourhq/magic-hour-mcp",
+      "docs": "https://docs.magichour.ai/integration/model-context-protocol",
+      "website": "https://magichour.ai/mcp",
+      "stars": 10,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "design-media",
+      "description": "Official Magic Hour MCP server for generating and editing video, images, and audio.",
+      "tier": "standard",
+      "endpoint": "https://mcp.magichour.ai/",
+      "tools": [
+        "create_video_from_image",
+        "create_video_from_text",
+        "create_lip_sync_video",
+        "swap_face_in_video",
+        "replace_character_in_video",
+        "translate_video",
+        "generate_image",
+        "edit_image",
+        "generate_music",
+        "estimate_video"
+      ],
+      "badge_url": null
     }
   ]
 }

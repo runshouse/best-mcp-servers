@@ -5,13 +5,13 @@
 
 A curated list of Model Context Protocol (MCP) servers for Claude, Cursor, VS Code and other AI clients. Browse every server with logos, tools, auth requirements and per-client install configs on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
-This list has **401 servers** (144 official vendor servers and 257 community servers) (1 verified). Servers are sorted by listing tier, then GitHub stars. `Official` marks a server published by the vendor of the product it connects to. `Verified` marks a listing whose vendor hosts the BestMCPServers.ai badge. `Featured` marks a paid placement. Star counts are from GitHub as of 2026-12-23; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
+This list has **402 servers** (145 official vendor servers and 257 community servers) (1 verified). Servers are sorted by listing tier, then GitHub stars. `Official` marks a server published by the vendor of the product it connects to. `Verified` marks a listing whose vendor hosts the BestMCPServers.ai badge. `Featured` marks a paid placement. Star counts are from GitHub as of 2026-12-23; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
 
 Know a server that belongs here? **[Submit it with a pull request](#how-to-submit)** and it can be listed here and on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
 ## Contents
 
-- [Design, Image & Media](#design-image--media) (44)
+- [Design, Image & Media](#design-image--media) (45)
 - [Developer Tools](#developer-tools) (41)
 - [AI & Agents](#ai--agents) (39)
 - [Cloud & DevOps](#cloud--devops) (34)
@@ -78,6 +78,7 @@ Design tools, image, audio and video.
 - **[Luma MCP](https://bestmcpservers.ai/servers/luma-mcp)** · [GitHub](https://github.com/JochenYang/luma-mcp) · ★ 115 — 多模型视觉理解 MCP 服务器，为不支持图片理解的 AI 编码模型提供视觉能力：分析截图、报错、UI 与文档，可接入多家主流视觉大模型。Multi-model vision MCP server that adds image understanding to AI coding models without native vision — analyze screenshots, errors, UI and...
 - **[Meshy MCP Server](https://bestmcpservers.ai/servers/meshy-mcp-server)** · [GitHub](https://github.com/meshy-dev/meshy-mcp-server) · ★ 110 — MCP server for Meshy AI 3D generation platform.
 - **[Gpt Image 2 6 MCP Server](https://bestmcpservers.ai/servers/gpt-image-2-6-mcp-server)** · [GitHub](https://github.com/fujc683/gpt-image-2-6-mcp-server) · ★ 101 — Use GPT Image 2.6 from Claude, Cursor and VS Code via MCP.
+- **[Magic Hour MCP](https://bestmcpservers.ai/servers/magic-hour)** · `Official` · [GitHub](https://github.com/magichourhq/magic-hour-mcp) · ★ 10 — Official Magic Hour MCP server for generating and editing video, images, and audio.
 - **[Cloudinary MCP](https://github.com/cloudinary/mcp)** · `Official` · [GitHub](https://github.com/cloudinary/mcp) · ★ 1 — Cloudinary MCP Server.
 - **[MakeAIVideo MCP](https://github.com/makeaivideo-ai/mcp)** · `Official` · [GitHub](https://github.com/makeaivideo-ai/mcp) · ★ 0 — Official MakeAIVideo MCP server for generating AI videos with scripts, voiceovers, talking avatars, captions, and social publishing.
 
