@@ -63,7 +63,7 @@ HTML for a website footer or docs page:
 </a>
 ```
 
-To link straight to the listing, swap the URL for `https://bestmcpservers.ai/servers/<your-slug>`.
+Keep the badge linked to `https://bestmcpservers.ai`. Listing pages can return 404 until a listing is published, so the homepage link is the one that always works.
 
 ## Automated checks
 

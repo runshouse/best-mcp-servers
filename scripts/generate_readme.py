@@ -178,7 +178,7 @@ def render(data):
     L.append(BADGE_HTML)
     L.append("```")
     L.append("")
-    L.append("To link straight to your listing, swap the URL for `https://bestmcpservers.ai/servers/<your-slug>`. Include the page URL as `badge_url` in your submission.")
+    L.append("Keep the badge linked to `https://bestmcpservers.ai`. Listing pages can return 404 until a listing is published, so the homepage link is the one that always works. Include the page URL as `badge_url` in your submission.")
     L.append("")
     L.append("## Inclusion criteria")
     L.append("")
