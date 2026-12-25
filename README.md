@@ -543,7 +543,7 @@ HTML for a website footer or docs page:
 <a href="https://bestmcpservers.ai"><img src="https://bestmcpservers.ai/badges/listed-light.svg" alt="BestMCPServers" width="179" height="38" /></a>
 ```
 
-To link straight to your listing, swap the URL for `https://bestmcpservers.ai/servers/<your-slug>`. Include the page URL as `badge_url` in your submission.
+Keep the badge linked to `https://bestmcpservers.ai`. Listing pages can return 404 until a listing is published, so the homepage link is the one that always works. Include the page URL as `badge_url` in your submission.
 
 ## Inclusion criteria
 
